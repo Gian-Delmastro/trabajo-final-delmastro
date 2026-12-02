@@ -1,0 +1,60 @@
+
+.create-workspace-screen {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 70vh;
+    padding: 48px 20px;
+    box-sizing: border-box;
+}
+
+.create-workspace-card {
+    width: 100%;
+    max-width: 560px;
+    padding: 32px;
+    box-sizing: border-box;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background-color: var(--surface);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.create-workspace-card__header {
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.create-workspace-card__eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #795184;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+}
+
+.create-workspace-card__title {
+    color: var(--text-primary);
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+}
+
+.create-workspace-card__subtitle {
+    margin-top: 12px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .create-workspace-screen {
+        padding: 24px 12px;
+    }
+
+    .create-workspace-card {
+        padding: 22px 18px;
+    }
+}

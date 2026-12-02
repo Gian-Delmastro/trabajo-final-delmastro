@@ -1,0 +1,76 @@
+
+.member-list {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: var(--surface);
+}
+
+.member-list__item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    transition: background-color 0.15s ease;
+}
+
+.member-list__item:hover {
+    background-color: rgba(63, 14, 64, 0.035);
+}
+
+.member-list__item + .member-list__item {
+    border-top: 1px solid var(--border);
+}
+
+.member-list__avatar {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.member-list__name {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.member-list__you {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.member-list__empty {
+    padding: 16px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+    .member-list__item {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .member-list__avatar {
+        width: 36px;
+        height: 36px;
+    }
+}

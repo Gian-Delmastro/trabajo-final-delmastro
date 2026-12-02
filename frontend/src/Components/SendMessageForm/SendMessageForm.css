@@ -1,0 +1,111 @@
+
+.send-message-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background-color: var(--surface);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.send-message-form:focus-within {
+    border-color: #96649f;
+    box-shadow: 0 0 0 2px rgba(150, 100, 159, 0.10);
+}
+
+.send-message-form__field {
+    display: flex;
+    flex-direction: column;
+}
+
+.send-message-form__field .form-field__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.send-message-form__textarea {
+    width: 100%;
+    min-height: 40px;
+    max-height: 120px;
+    padding: 8px 4px;
+    box-sizing: border-box;
+    resize: none;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.send-message-form__textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.send-message-form__submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background-color: #68436f;
+    color: #ffffff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.send-message-form__submit:hover:not(:disabled) {
+    background-color: #53335a;
+    transform: scale(1.05);
+}
+
+.send-message-form__submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.send-message-form__spinner {
+    animation: send-message-spin 1s linear infinite;
+}
+
+.send-message-form__error {
+    grid-column: 1 / -1;
+}
+
+@keyframes send-message-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 480px) {
+    .send-message-form {
+        gap: 8px;
+        padding: 6px 8px;
+    }
+
+    .send-message-form__submit {
+        width: 40px;
+        height: 40px;
+    }
+
+    .send-message-form__textarea {
+        min-height: 40px;
+        padding: 9px 4px;
+    }
+}

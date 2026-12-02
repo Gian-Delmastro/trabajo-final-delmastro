@@ -1,0 +1,41 @@
+.add-member-form {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.add-member-form__title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.add-member-form__help {
+  margin-top: -8px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+/* En pantallas anchas: email | rol | boton en una fila. En angostas: apilados */
+.add-member-form__fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  align-items: end;
+}
+
+@media (min-width: 700px) {
+  .add-member-form__fields {
+    grid-template-columns: minmax(0, 1fr) 180px 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .add-member-form {
+    padding: 16px;
+  }
+}

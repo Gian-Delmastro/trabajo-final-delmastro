@@ -1,0 +1,165 @@
+
+.message-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.message-list__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    position: relative;
+    transition: background-color 0.15s ease;
+}
+
+.message-list__item:hover {
+    background-color: var(--surface);
+}
+
+.message-list__avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 7px;
+    background-color: #68436f;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.message-list__main {
+    flex: 1;
+    min-width: 0;
+}
+
+.message-list__header {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.message-list__author {
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.message-list__date {
+    color: var(--text-muted);
+    font-size: 0.72rem;
+}
+
+.message-list__content {
+    color: var(--text-primary);
+    margin-top: 3px;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.message-list__empty {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    padding: 24px 12px;
+    text-align: center;
+}
+
+/* Acciones de los mensajes */
+
+.message-list__actions {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.message-list__actions button {
+    padding: 5px 9px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background-color: var(--surface);
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.message-list__actions button:hover {
+    background-color: var(--border);
+    color: var(--text-primary);
+}
+
+.message-list__actions button:last-child {
+    color: #b45b5b;
+}
+
+.message-list__actions button:last-child:hover {
+    background-color: rgba(180, 91, 91, 0.12);
+    color: #963f3f;
+}
+
+.message-list__actions--side {
+    flex-shrink: 0;
+    margin-top: 0;
+    align-self: flex-start;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}
+
+.message-list__item:hover .message-list__actions--side,
+.message-list__actions--side:focus-within {
+    opacity: 1;
+}
+
+/* Edición de mensajes */
+
+.message-list__edit-input {
+    width: 100%;
+    min-height: 80px;
+    margin-top: 10px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--surface);
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 0.95rem;
+    resize: vertical;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.message-list__edit-input:focus {
+    border-color: #96649f;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .message-list__item {
+        gap: 9px;
+        padding: 10px 6px;
+    }
+
+    .message-list__avatar {
+        width: 32px;
+        height: 32px;
+        font-size: 0.78rem;
+    }
+
+    .message-list__actions--side {
+        opacity: 1;
+    }
+
+    .message-list__actions--side button {
+        padding: 5px 7px;
+    }
+}

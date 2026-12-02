@@ -1,0 +1,76 @@
+
+.add-channel-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 12px 8px 20px;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+.add-channel-form__title {
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.add-channel-form__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+/* Campos de texto */
+.add-channel-form .form-field label {
+    color: #e8dfe9;
+    font-size: 0.8rem;
+}
+
+.add-channel-form input,
+.add-channel-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    outline: none;
+    background-color: rgba(0, 0, 0, 0.2);
+    color: #ffffff;
+    font-size: 0.85rem;
+}
+
+.add-channel-form input::placeholder,
+.add-channel-form textarea::placeholder {
+    color: #c4b5c5;
+}
+
+.add-channel-form input:focus,
+.add-channel-form textarea:focus {
+    border-color: #d8b4e2;
+}
+
+/* Botón */
+.add-channel-form__submit button {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    background-color: #7c4d85;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.add-channel-form__submit button:hover {
+    background-color: #96649f;
+}
+
+/* Mensajes */
+.add-channel-form .alert {
+    font-size: 0.8rem;
+}
